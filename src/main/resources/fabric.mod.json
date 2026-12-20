@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "donutsp",
+	"version": "${version}",
+	"name": "DonutSMP Singleplayer",
+	"description": "Makes a singleplayer world look and feel like DonutSMP: sidebar, /rtp, /baltop, /bal and more. Personal client mod, singleplayer only.",
+	"authors": [
+		"donutsp contributors"
+	],
+	"contact": {
+		"homepage": "https://github.com/thomashendrixkw-code/donutsmp-singleplayer",
+		"sources": "https://github.com/thomashendrixkw-code/donutsmp-singleplayer",
+		"issues": "https://github.com/thomashendrixkw-code/donutsmp-singleplayer/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/donutsp/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.donutsp.DonutSP"
+		],
+		"client": [
+			"com.donutsp.client.DonutSPClient"
+		]
+	},
+	"mixins": [
+		"donutsp.mixins.json",
+		{
+			"config": "donutsp.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

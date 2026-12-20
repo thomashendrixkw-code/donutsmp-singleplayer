@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "donutsp-test",
+	"version": "1.0.0",
+	"name": "DonutSMP Singleplayer - in-game tests",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"com.donutsp.test.DonutClientGameTest"
+		]
+	},
+	"depends": {
+		"donutsp": "*"
+	}
+}
